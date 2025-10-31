@@ -1,0 +1,100 @@
+body {
+    background: #e6f9ec;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.container {
+    background: #f4fff8;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 32px 28px 24px 28px;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(60, 120, 80, 0.10);
+    border: 2px solid #b7eacb;
+}
+
+h1, h2, h3 {
+    color: #3a7d5d;
+    text-align: center;
+}
+
+label {
+    font-weight: 500;
+    color: #3a7d5d;
+}
+
+textarea, input[type="text"], input[type="url"], input[type="text"]:read-only {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px 0;
+    border: 1.5px solid #b7eacb;
+    border-radius: 8px;
+    background: #e6f9ec;
+    font-size: 1em;
+    color: #2e5d44;
+    box-sizing: border-box;
+    transition: border 0.2s;
+}
+
+textarea:focus, input:focus {
+    border: 2px solid #7ed6a7;
+    outline: none;
+}
+
+.cancion {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    margin: 8px 4px 0 0;
+    transition: background 0.2s, color 0.2s;
+}
+
+button.principal {
+    background: #7ed6a7;
+    color: #fff;
+    font-weight: bold;
+}
+
+button.principal:hover {
+    background: #3a7d5d;
+}
+
+button.secundario {
+    background: #e6f9ec;
+    color: #3a7d5d;
+    border: 1.5px solid #b7eacb;
+}
+
+button.secundario:hover {
+    background: #b7eacb;
+}
+
+#resultado {
+    margin-top: 30px;
+    background: #d8fbe6;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1.5px solid #b7eacb;
+    text-align: center;
+}
+
+#linkGenerado {
+    margin: 10px 0;
+    background: #e6f9ec;
+    color: #2e5d44;
+    border: 1.5px solid #b7eacb;
+    border-radius: 8px;
+    padding: 8px;
+    width: 90%;
+    font-size: 1em;
+}

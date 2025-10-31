@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Regala una Carta y Canciones</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💚 Regala una Carta y Canciones 💚</h1>
+        <form id="giftForm">
+            <label for="carta">Carta para tu persona especial:</label>
+            <textarea id="carta" rows="4" required placeholder="Escribe tu carta aquí..."></textarea>
+            
+            <div id="canciones">
+                <h3>Canciones</h3>
+                <div class="cancion">
+                    <input type="text" placeholder="Título de la canción" class="titulo" required>
+                    <input type="url" placeholder="Link de la canción" class="link" required>
+                </div>
+            </div>
+            <button type="button" class="secundario" onclick="agregarCancion()">Agregar otra canción</button>
+            <button type="submit" class="principal">Generar link para compartir</button>
+        </form>
+        <div id="resultado" style="display:none;">
+            <h2>¡Listo para compartir! 💌</h2>
+            <input type="text" id="linkGenerado" readonly>
+            <button onclick="copiarLink()" class="principal">Copiar link</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
